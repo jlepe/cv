@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Currículum de Javier Lepe Sabando, Senior Software Engineer especializado en backend, Go y sistemas distribuidos.">
-  <title>Javier Lepe Sabando · Senior Software Engineer</title>
+  <meta name="description" content="Currículum de Javier Lepe Sabando, Technical Leader (Acting) en Mercado Libre, especializado en backend, Go y sistemas distribuidos.">
+  <title>Javier Lepe Sabando · Technical Leader (Acting)</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -12,7 +12,7 @@
   <header class="hero" id="inicio">
     <div class="wrap">
       <nav class="top" aria-label="Navegación principal">
-        <a class="monogram" href="#inicio" aria-label="Inicio">JL</a>
+        <a class="monogram" href="#inicio" aria-label="Inicio">JL<span aria-hidden="true">.</span></a>
         <div>
           <a href="#experiencia">Experiencia</a>
           <a href="#formacion">Formación</a>
@@ -20,14 +20,17 @@
         </div>
       </nav>
       <div class="intro">
-        <p class="eyebrow">Ingeniería de software <span aria-hidden="true">/</span> Chile</p>
-        <h1>Javier Lepe<br>
-          Sabando</h1>
-        <p class="role">Senior Software Engineer <span>en Mercado Libre</span></p>
-        <p class="summary">Desarrollo servicios backend y microservicios con Go. Mi trayectoria combina sistemas distribuidos, integraciones y plataformas de experiencia de cliente.</p>
-        <div class="contacts">
-          <a class="button" href="https://www.linkedin.com/in/jlepesabando/">LinkedIn <span aria-hidden="true">↗</span></a>
-          <a class="button secondary" href="https://github.com/jlepe">GitHub <span aria-hidden="true">↗</span></a>
+        <div>
+          <p class="eyebrow">Ingeniería de software · Chile</p>
+          <h1>Javier Lepe <span>Sabando</span></h1>
+        </div>
+        <div class="profile">
+          <p class="role">Technical Leader (Acting) <span>en Mercado Libre</span></p>
+          <p class="summary">Desarrollo servicios backend y microservicios con Go. Mi trayectoria combina sistemas distribuidos, integraciones y plataformas de experiencia de cliente.</p>
+          <div class="contacts">
+            <a class="button" href="https://www.linkedin.com/in/jlepesabando/">LinkedIn <span aria-hidden="true">↗</span></a>
+            <a class="button secondary" href="https://github.com/jlepe">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
       </div>
     </div>
@@ -36,11 +39,16 @@
     <div>
       <section id="experiencia" aria-labelledby="experiencia-titulo">
         <h2 id="experiencia-titulo">Experiencia</h2>
+        <div class="timeline">
         <article class="entry">
           <p class="date">Desde julio de 2022</p>
-          <h3>Senior Software Engineer</h3>
-          <p class="org">Mercado Libre</p>
-          <p>Liderazgo del desarrollo backend del equipo CX – Help!, con una arquitectura de microservicios en Go.</p>
+          <h3>Mercado Libre</h3>
+          <p class="mercado-summary">Desarrollo y liderazgo técnico en backend, con experiencia en microservicios en Go para CX – Help!</p>
+          <ol class="roles" role="list" reversed>
+            <li><h4>Technical Leader (Acting)</h4><p class="date">Mar. 2026 – Actualidad</p></li>
+            <li><h4>Senior Software Engineer</h4><p class="date">Mar. 2025 – Mar. 2026</p></li>
+            <li><h4>Software Engineer</h4><p class="date">Jul. 2022 – Mar. 2025</p></li>
+          </ol>
         </article>
         <article class="entry">
           <p class="date">Feb. 2020 – Jul. 2022</p>
@@ -64,6 +72,7 @@
           <p class="org">Trapem</p>
           <p>Desarrollé una plataforma de venta de vehículos con Laravel y MySQL y una integración en Java para la facturación de clientes de Chilquinta.</p>
         </article>
+        </div>
       </section>
       <section id="proyectos" aria-labelledby="proyectos-titulo">
         <h2 id="proyectos-titulo">Proyectos y voluntariado</h2>
@@ -106,7 +115,7 @@
   </main>
   <footer class="wrap footer">
     <span>Javier Lepe Sabando</span>
-    <a href="#inicio">Volver arriba ↑</a>
+    <a href="#inicio">Volver arriba <span aria-hidden="true">↑</span></a>
   </footer>
 </body>
 </html>
