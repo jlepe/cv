@@ -95,8 +95,8 @@ footer { border-top: 1px solid var(--line); font-size: .9rem; padding-block: 1.4
   h2 { font-size: 1.55rem; margin: 1.4rem 0 1rem; }
   h3 { font-size: 1.2rem; }
   .previous { break-before: page; }
-  .roles > li { padding-bottom: 2rem; }
-  .roles ul { line-height: 1.55; }
+  .roles > li { padding-bottom: 1.3rem; }
+  .roles ul { line-height: 1.42; }
   section + section, .company + .company, aside { margin-top: 1rem; padding-top: .75rem; }
   .previous.company { border: none; padding: 0; }
   aside { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.3rem; border-top: 1px solid var(--line); font-size: .87rem; }
