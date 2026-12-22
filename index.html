@@ -1,138 +1,130 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="es">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Currículum de Javier Lepe Sabando, Technical Leader (Acting) en Mercado Libre, especializado en backend, Go y sistemas distribuidos.">
+  <meta name="description" content="Javier Lepe Sabando, Technical Leader (Acting) en Mercado Libre. Arquitectura de sistemas distribuidos, backend en Go y plataformas de atención de alta concurrencia.">
   <title>Javier Lepe Sabando · Technical Leader (Acting)</title>
   <link rel="stylesheet" href="styles.css">
+  <script defer src="surface.js"></script>
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
-  <header class="hero" id="inicio">
-    <div class="wrap">
-      <nav class="top" aria-label="Navegación principal">
-        <a class="monogram" href="#inicio" aria-label="Inicio">JL<span aria-hidden="true">.</span></a>
-        <div>
-          <a href="#experiencia">Experiencia</a>
-          <a href="#formacion">Formación</a>
-          <a href="#proyectos">Proyectos</a>
-        </div>
-      </nav>
-      <div class="intro">
-        <div>
-          <p class="eyebrow">Ingeniería de software · Chile</p>
-          <h1>Javier Lepe <span>Sabando</span></h1>
-        </div>
-        <div class="profile">
-          <p class="role">Technical Leader (Acting) <span>en Mercado Libre</span></p>
-          <p class="summary">Empecé en Mercado Libre desarrollando en Go los servicios que reciben las solicitudes de ayuda. Hoy lidero el diseño del sistema que asigna esos casos a representantes en toda la región.</p>
-          <div class="contacts">
-            <a class="button" href="https://www.linkedin.com/in/jlepesabando/">LinkedIn <span aria-hidden="true">↗</span></a>
-            <a class="button secondary" href="https://github.com/jlepe">GitHub <span aria-hidden="true">↗</span></a>
-          </div>
+  <header id="inicio">
+    <nav class="wrap" aria-label="Principal">
+      <a class="logo" href="#inicio" aria-label="Inicio">JL<span>.</span></a>
+      <div class="links">
+        <a href="#experiencia">Experiencia</a>
+        <a href="#formacion">Formación</a>
+        <a href="#proyectos">Voluntariado</a>
+      </div>
+      <a class="download" href="Javier-Lepe-Sabando-CV.pdf" download>Descargar CV <span aria-hidden="true">↓</span></a>
+    </nav>
+    <div class="hero">
+      <canvas aria-hidden="true"></canvas>
+      <div class="wrap">
+        <p class="label">Ingeniería de software &nbsp; / &nbsp; Chile</p>
+        <h1>Javier Lepe <span>Sabando</span></h1>
+        <p class="role">Technical Leader (Acting) <span>en Mercado Libre</span></p>
+        <p class="summary">Lidero el diseño de sistemas distribuidos para la atención al cliente en Latinoamérica. Me especializo en servicios de alta concurrencia en Go y en traducir reglas de negocio complejas en soluciones que puedan escalar entre canales y mercados.</p>
+        <div class="contacts">
+          <a href="https://www.linkedin.com/in/jlepesabando/">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/jlepe">GitHub <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </div>
   </header>
-  <main class="wrap layout" id="contenido">
+  <main id="contenido" class="wrap">
     <div>
-      <section id="experiencia" aria-labelledby="experiencia-titulo">
-        <h2 id="experiencia-titulo">Experiencia</h2>
-        <div class="timeline">
-        <article class="entry">
-          <p class="date">Desde julio de 2022</p>
-          <h3>Mercado Libre</h3>
-          <ol class="roles" role="list" reversed>
+      <section id="experiencia">
+        <h2>Experiencia</h2>
+        <article class="company">
+          <div class="heading">
+            <h3>Mercado Libre</h3>
+            <p class="date">Jul. 2022 – Actualidad</p>
+          </div>
+          <ol class="roles" role="list">
             <li>
-              <div class="role-heading">
-                <h4>Technical Leader (Acting) · Asignador</h4>
-                <p class="date">Mar. 2026 – Actualidad</p>
-              </div>
-              <p>Defino la arquitectura del Asignador y cómo se coordinan sus servicios. Ante cada nueva modalidad de atención, decido qué capacidades podemos reutilizar y qué lógica conviene mantener independiente para que cada flujo pueda evolucionar sin afectar a los demás.</p>
+              <h4>Technical Leader (Acting)</h4>
+              <p class="meta">Asignador <span>Mar. 2026 – Actualidad</span></p>
+              <ul>
+                <li>Defino la arquitectura del Asignador, el sistema que distribuye las solicitudes de soporte entre representantes en todos los sitios de Mercado Libre.</li>
+                <li>Coordino el diseño de los servicios que intervienen en cada etapa de la atención, desde la disponibilidad de canales hasta la asignación del caso.</li>
+                <li>Al incorporar un nuevo flujo de atención, identifico qué reglas pueden compartir los canales y qué excepciones conviene aislar para que cada canal evolucione de forma independiente.</li>
+              </ul>
             </li>
             <li>
-              <div class="role-heading">
-                <h4>Senior Software Engineer · Asignador</h4>
-                <p class="date">Mar. 2025 – Mar. 2026</p>
-              </div>
-              <p>Traduje las necesidades de los distintos canales de soporte en reglas de asignación para todos los sitios de Mercado Libre. Estas reglas determinaban quién podía atender cada caso, mientras que los tiempos de atención estimados por el sistema definían qué canales ofrecer al usuario.</p>
+              <h4>Senior Software Engineer</h4>
+              <p class="meta">Asignador <span>Mar. 2025 – Mar. 2026</span></p>
+              <ul>
+                <li>Convertí los requisitos de los distintos canales de soporte en reglas de asignación para seleccionar qué representantes podían atender cada caso.</li>
+                <li>Participé en el desarrollo del sistema que estima los tiempos de atención y habilita los canales de contacto disponibles para cada consulta.</li>
+              </ul>
             </li>
             <li>
-              <div class="role-heading">
-                <h4>Software Engineer · CX Help</h4>
-                <p class="date">Jul. 2022 – Mar. 2025</p>
-              </div>
-              <p>Desarrollé los microservicios en Go que convierten las consultas de los usuarios en tickets de soporte. Diseñé estos servicios para mantener el rendimiento en condiciones de alta concurrencia.</p>
+              <h4>Software Engineer</h4>
+              <p class="meta">CX Help <span>Jul. 2022 – Mar. 2025</span></p>
+              <p>Desarrollé en Go los microservicios que reciben las solicitudes de ayuda y generan los tickets de soporte. El diseño priorizaba el rendimiento ante picos de consultas simultáneas.</p>
             </li>
           </ol>
         </article>
-        <article class="entry">
-          <p class="date">Feb. 2020 – Jul. 2022</p>
-          <h3>Desarrollador Backend</h3>
-          <p class="org">Jumpitt Labs</p>
+        <article class="company previous">
+          <div class="heading"><h3>Jumpitt Labs</h3><p class="date">Feb. 2020 – Jul. 2022</p></div>
+          <h4>Desarrollador Backend</h4>
           <ul>
-            <li>Desarrollé microservicios con Python, Bottle, Flask y PostgreSQL. Mantuve una plataforma CRM e implementé integraciones con terceros, incluido el Servicio de Registro Civil e Identificación mediante SOAP.</li>
-            <li>Participé en el desarrollo de Autoriza y AutorizaDTE con Go, Node.js, Nuxt y Lumen.</li>
-            <li>Contenericé servicios con Docker, trabajé con AWS Lambda e implementé pruebas unitarias con Mocha y Chai. Los despliegues se gestionaban con GitLab CI/CD.</li>
+            <li>Desarrollé microservicios en Python con Flask, Bottle y PostgreSQL e integré servicios externos, entre ellos los del Registro Civil de Chile mediante SOAP.</li>
+            <li>Contribuí al desarrollo de Autoriza y AutorizaDTE con Go, Node.js, Nuxt y Lumen. Implementé pruebas unitarias con Mocha y Chai y desplegué servicios con Docker y GitLab CI/CD.</li>
           </ul>
         </article>
-        <article class="entry">
-          <p class="date">May. 2019 – Feb. 2020</p>
-          <h3>Desarrollador de proyectos internos</h3>
-          <p class="org">Ziemax Ediciones</p>
-          <p>Desarrollé y mantuve plataformas de CRM, evaluación de estudiantes e inscripción a charlas y webinars, con CakePHP y MySQL/MariaDB.</p>
+        <article class="company">
+          <div class="heading"><h3>Ziemax Ediciones</h3><p class="date">May. 2019 – Feb. 2020</p></div>
+          <h4>Desarrollador de proyectos internos</h4>
+          <p>Desarrollé y mantuve plataformas de evaluación estudiantil, gestión de clientes e inscripción a seminarios con CakePHP, MySQL y MariaDB.</p>
         </article>
-        <article class="entry">
-          <p class="date">Ene. – Mar. 2018</p>
-          <h3>Práctica profesional</h3>
-          <p class="org">Trapem</p>
-          <p>Desarrollé una plataforma de venta de vehículos con Laravel y MySQL y una integración en Java para la facturación de clientes de Chilquinta.</p>
+        <article class="company">
+          <div class="heading"><h3>Trapem</h3><p class="date">Ene. – Mar. 2018</p></div>
+          <h4>Práctica profesional</h4>
+          <p>Desarrollé una plataforma de venta de vehículos con Laravel y MySQL e integré en Java un servicio de facturación para clientes de Chilquinta.</p>
         </article>
-        </div>
       </section>
-      <section id="proyectos" aria-labelledby="proyectos-titulo">
-        <h2 id="proyectos-titulo">Proyectos y voluntariado</h2>
-        <article class="entry">
-          <h3>Sistema de Gestión del Voluntariado</h3>
-          <p class="org">Cruz Roja Chilena</p>
-          <p>Desarrollé un aula virtual con Laravel y MySQL, alojada en Google Cloud.</p>
-        </article>
-        <article class="entry">
-          <h3>Gestión de información y trabajo con jóvenes</h3>
-          <p>Participé en la red Surge Information Management Support (SIMS) de la IFRC en las Américas y dirigí el Departamento de Juventud de la Cruz Roja Chilena en Viña del Mar.</p>
-        </article>
+      <section id="proyectos">
+        <h2>Voluntariado y tecnología</h2>
+        <h3>Cruz Roja Chilena</h3>
+        <p>Dirigí el Departamento de Juventud de la filial de Viña del Mar y desarrollé un aula virtual para el voluntariado con Laravel y MySQL en Google Cloud.</p>
+        <h3>IFRC · Región de las Américas</h3>
+        <p>Participé en la red Surge Information Management Support (SIMS), dedicada a la gestión de información durante emergencias.</p>
       </section>
     </div>
-    <aside aria-label="Formación y habilidades">
-      <section id="formacion" class="panel" aria-labelledby="formacion-titulo">
-        <h2 id="formacion-titulo">Formación</h2>
-        <p class="date">2020 – 2022</p>
+    <aside aria-label="Perfil técnico y académico">
+      <section id="formacion">
+        <h2>Formación</h2>
         <h3>Magíster en Ingeniería Informática</h3>
-        <p>Pontificia Universidad Católica de Valparaíso · <em>Summa Cum Laude</em></p>
-        <p class="date">2015 – 2018</p>
+        <p>Pontificia Universidad Católica de Valparaíso</p>
+        <p class="date">2020 – 2022</p>
+        <p class="honor">Summa Cum Laude</p>
         <h3>Ingeniería de Ejecución en Informática</h3>
         <p>Pontificia Universidad Católica de Valparaíso</p>
+        <p class="date">2015 – 2018</p>
       </section>
-      <section class="panel" aria-labelledby="tecnologias-titulo">
-        <h2 id="tecnologias-titulo">Tecnologías</h2>
-        <ul class="tags" role="list">
-          <li>Go</li><li>Python</li><li>Node.js</li><li>TypeScript</li><li>PostgreSQL</li>
-          <li>MySQL</li><li>Docker</li><li>GitLab CI/CD</li><li>AWS Lambda</li><li>Google Cloud</li>
-        </ul>
+      <section>
+        <h2>Tecnologías</h2>
+        <dl>
+          <dt>Backend</dt><dd>Go, Python, Node.js, TypeScript, PHP, Java</dd>
+          <dt>Bases de datos</dt><dd>PostgreSQL, MySQL, MariaDB</dd>
+          <dt>Infraestructura y despliegue</dt><dd>Docker, AWS Lambda, Google Cloud, GitLab CI/CD</dd>
+        </dl>
       </section>
-      <section class="panel" aria-labelledby="cursos-titulo">
-        <h2 id="cursos-titulo">Cursos y certificaciones</h2>
-        <ul class="courses">
-          <li><strong>2021</strong> · Architecting on AWS, Advanced Architecting on AWS, Systems Operations on AWS y AWS Technical Essentials.</li>
-          <li><strong>2020</strong> · Scrum Foundation Professional Certificate (SFPC), CertiProf.</li>
-        </ul>
+      <section>
+        <h2>Cursos y certificaciones</h2>
+        <h3>Amazon Web Services</h3>
+        <p>Advanced Architecting on AWS, Architecting on AWS, Systems Operations on AWS y AWS Technical Essentials</p>
+        <p class="date">2021</p>
+        <h3>CertiProf</h3>
+        <p>Scrum Foundation Professional Certificate (SFPC)</p>
+        <p class="date">2020</p>
       </section>
     </aside>
   </main>
-  <footer class="wrap footer">
-    <span>Javier Lepe Sabando</span>
-    <a href="#inicio">Volver arriba <span aria-hidden="true">↑</span></a>
-  </footer>
+  <footer class="wrap"><span>Javier Lepe Sabando</span><a href="#inicio">Volver arriba ↑</a></footer>
 </body>
 </html>
